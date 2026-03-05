@@ -1,0 +1,374 @@
+/* ============================================
+   LOVING HOMES - STYLE SHEET (SIMPLIFIED)
+   Version: 4.0 - نسخة مبسطة
+   ============================================ */
+
+/* ----- المتغيرات الأساسية ----- */
+:root {
+    --gold: #FFD966;
+    --bg-dark: #000000;
+    --bg-card: #111111;
+    --text-light: #ffffff;
+    --text-muted: #cccccc;
+    --border-light: rgba(255,255,255,0.1);
+    --shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* ----- إعادة تعيين أساسي ----- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    line-height: 1.6;
+    color: var(--text-light);
+    background: var(--bg-dark) !important;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 0;
+}
+
+/* ----- جميع الخلفيات سوداء ----- */
+body, section, header, footer, .hero, .card, [class*="section"] {
+    background: var(--bg-dark) !important;
+}
+
+/* ===== رأس الصفحة ===== */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--text-light);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+nav ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-light);
+    font-weight: 600;
+    padding: 0.5rem 0;
+    border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--gold);
+    border-bottom-color: var(--gold);
+}
+
+/* ===== القائمة للجوال ===== */
+.mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: var(--text-light);
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .mobile-menu-btn {
+        display: block;
+    }
+    
+    nav {
+        position: fixed;
+        top: 70px;
+        right: -100%;
+        width: 250px;
+        height: 100vh;
+        background: var(--bg-dark);
+        border-left: 1px solid var(--border-light);
+        transition: 0.3s;
+    }
+    
+    nav.active {
+        right: 0;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        padding: 2rem;
+    }
+}
+
+/* ===== الأزرار ===== */
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-primary {
+    background: #1E3A5F;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #153250;
+    transform: translateY(-2px);
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: black;
+}
+
+.btn-gold:hover {
+    background: #e6c300;
+}
+
+/* ===== قسم البطل ===== */
+.hero {
+    text-align: center;
+    padding: 3rem 0;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.7);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+/* ===== الشبكات والبطاقات ===== */
+.section-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.section-title {
+    font-size: 2rem;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--gold);
+    margin: 0.5rem auto;
+}
+
+.grid-3, .grid-4 {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.grid-3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.grid-4 { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+
+.card, .feature-card, .package-card {
+    background: var(--bg-card);
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 1px solid var(--border-light);
+    transition: all 0.3s;
+}
+
+.card:hover, .feature-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--gold);
+}
+
+.card-img {
+    height: 200px;
+    margin: -1.5rem -1.5rem 1rem -1.5rem;
+    overflow: hidden;
+    border-radius: 12px 12px 0 0;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.stat-card {
+    background: var(--bg-card);
+    padding: 1.5rem;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid var(--border-light);
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--gold);
+}
+
+/* ===== شريط إمكانية الوصول (مبسط) ===== */
+.accessibility-toolbar {
+    position: fixed;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    z-index: 9999;
+}
+
+.toolbar-toggle {
+    background: #1E3A5F;
+    color: white;
+    border: 2px solid var(--gold);
+    width: 50px;
+    height: 50px;
+    border-radius: 50% 0 0 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 1.5rem;
+    margin-right: -5px;
+}
+
+.toolbar-panel {
+    background: var(--bg-dark);
+    border: 2px solid var(--gold);
+    border-radius: 15px 0 0 15px;
+    padding: 1rem;
+    width: 250px;
+    position: absolute;
+    top: 0;
+    right: -260px;
+    transition: 0.3s;
+}
+
+.toolbar-panel.open {
+    right: 50px;
+}
+
+.toolbar-section {
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.toolbar-section h3 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.font-size-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.font-size-btn {
+    background: #1E3A5F;
+    color: white;
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* ===== تذييل الصفحة ===== */
+footer {
+    border-top: 1px solid var(--border-light);
+    padding: 2rem 0 1rem;
+    margin-top: 2rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-light);
+}
+
+/* ===== فئات إمكانية الوصول ===== */
+body.large-text { font-size: 120%; }
+body.xlarge-text { font-size: 150%; }
+
+body.high-contrast {
+    background: black !important;
+    color: yellow !important;
+}
+
+body.high-contrast * {
+    background: black !important;
+    color: yellow !important;
+    border-color: yellow !important;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2rem; }
+    .section-title { font-size: 1.8rem; }
+    .toolbar-panel { width: 220px; }
+}
+
+@media (max-width: 480px) {
+    .hero-actions .btn {
+        display: block;
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+}

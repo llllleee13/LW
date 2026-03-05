@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loving Homes - اتصل بنا</title>
+    <meta name="description" content="تواصل مع Loving Homes - فريقنا جاهز للإجابة على استفساراتك">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">تخطى إلى المحتوى الرئيسي</a>
+
+    <header>
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                Loving <span>Homes</span>
+            </a>
+            <nav aria-label="القائمة الرئيسية">
+                <ul class="nav-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="services.html">خدماتنا</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="contact.html" class="active">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('images/contact-header.jpg');">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>اتصل بنا</h1>
+                    <p>نحن هنا للإجابة على استفساراتك وترتيب الحزم المخصصة</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Info -->
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-details">
+                                <h3>الهاتف</h3>
+                                <p>٠٧٩١٢٣٤٥٦٧</p>
+                                <p style="color: var(--text-light);">متاح ٢٤ ساعة</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-details">
+                                <h3>البريد الإلكتروني</h3>
+                                <p>info@lovinghomes.com</p>
+                                <p style="color: var(--text-light);">نرد خلال ٢٤ ساعة</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h3>العنوان</h3>
+                                <p>عمان - الأردن</p>
+                                <p style="color: var(--text-light);">شارع الملك عبدالله الثاني</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <div class="contact-icon">⏰</div>
+                            <div class="contact-details">
+                                <h3>ساعات العمل</h3>
+                                <p>السبت - الخميس: ٢٤ ساعة</p>
+                                <p>الجمعة: طوارئ فقط</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div>
+                        <div class="section-header" style="text-align: right; margin-bottom: 2rem;">
+                            <h2 class="section-title" style="text-align: right;">أرسل لنا رسالة</h2>
+                            <p>للاستفسار عن الخدمات أو ترتيب حزمة مخصصة</p>
+                        </div>
+                        
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">الاسم الكامل *</label>
+                                <input type="text" id="name" name="name" class="form-control" required placeholder="أدخل اسمك">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">البريد الإلكتروني *</label>
+                                <input type="email" id="email" name="email" class="form-control" required placeholder="example@domain.com">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">رقم الهاتف</label>
+                                <input type="tel" id="phone" name="phone" class="form-control" placeholder="٠٧٩xxxxxxx">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">الرسالة *</label>
+                                <textarea id="message" name="message" class="form-control" rows="5" required placeholder="اكتب رسالتك هنا... للاستفسار عن الحزم المخصصة أو الخدمات"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block">إرسال الرسالة</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Map -->
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3384.511728119183!2d35.905664!3d31.971279!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDU4JzE2LjYiTiAzNcKwNTQnMjAuNCJF!5e0!3m2!1sen!2sjo!4v1620000000000!5m2!1sen!2sjo"
+                        title="خريطة موقع Loving Homes"
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">Loving <span>Homes</span></div>
+                    <p>الرائدون في تقديم الرعاية الفاخرة للكلاب.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-title">روابط سريعة</h4>
+                    <ul>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="services.html">الخدمات</a></li>
+                        <li><a href="packages.html">الحزم</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4 class="footer-title">معلومات التواصل</h4>
+                    <p>📞 ٠٧٩١٢٣٤٥٦٧</p>
+                    <p>✉️ info@lovinghomes.com</p>
+                    <p>📍 عمان - الأردن</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2024 Loving Homes - جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
